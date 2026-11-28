@@ -16,6 +16,6 @@
   ],
   "shortcuts": [
     { "name": "Veteranos São Francisco", "short_name": "Veteranos", "url": "Painel_Veteranos.html", "icons": [{ "src": "icons/vet-192.png", "sizes": "192x192" }] },
-    { "name": "Croma 2 Futebol de Sexta", "short_name": "Sexta", "url": "Painel_Sexta.html", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Croma 2 Futebol de Sexta", "short_name": "Sexta", "url": "Painel_Sexta.html", "icons": [{ "src": "icons/sexta-192.png", "sizes": "192x192" }] }
   ]
 }

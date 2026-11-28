@@ -493,8 +493,8 @@ function vHero() {
   const jg = D.jogos.filter(j => j.grupo === g);
   const rod = new Set(jg.map(j => j.data)).size;
   const at = ativos(g).length;
-  const esc_ = g === 'Veteranos São Francisco';
-  return '<section class="hero' + (esc_ ? ' com-esc' : '') + '">' + (esc_ ? '<img class="esc" src="icons/escudo_veteranos.png" alt="">' : '') + '<div class="kick">' + I.kick + '</div><h2>' + esc(I.curto) + ' <em>' + esc(I.sub) + '</em></h2>' +
+  const esc_ = { 'Veteranos São Francisco': 'icons/escudo_veteranos.png', 'Croma 2 Futebol de Sexta': 'icons/escudo_sexta.png' }[g];
+  return '<section class="hero' + (esc_ ? ' com-esc' : '') + '">' + (esc_ ? '<img class="esc" src="' + esc_ + '" alt="">' : '') + '<div class="kick">' + I.kick + '</div><h2>' + esc(I.curto) + ' <em>' + esc(I.sub) + '</em></h2>' +
     '<div class="stats"><div><b>' + rod + '</b><span>rodadas</span></div><div><b>' + jg.length + '</b><span>jogos</span></div><div><b>' + at + '</b><span>ativos</span></div></div></section>';
 }
 
